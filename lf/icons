@@ -164,6 +164,7 @@ fi             # FILE
 *.typ           
 *.slint         󰔃
 *.odin          
+*.ipynb         
 
 # file names (vim-devicons) (case-insensitive not supported in lf)
 *gruntfile.coffee       
