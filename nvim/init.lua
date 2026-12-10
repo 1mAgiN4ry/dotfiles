@@ -42,7 +42,7 @@ vim.opt.splitright = true
 vim.opt.cursorline = true
 vim.opt.updatetime = 300
 vim.opt.timeoutlen = 500
-vim.opt.colorcolumn = { 80, 100 }
+vim.opt.colorcolumn = "80,100"
 
 -- Show tabs, spaces, and trailing whitespace
 vim.opt.list = true
@@ -89,7 +89,7 @@ vim.api.nvim_create_autocmd("FileType", {
 
 vim.lsp.config("tinymist", { settings = { formatterMode = "typstyle" } })
 vim.lsp.enable({
-	"clangd", "gopls", "rust_analyzer", "julials",
+	"clangd", "rust_analyzer", "julials",
 	"html", "cssls", "ts_ls", "svelte", "tinymist",
 	"slint_lsp", "ols"
 })
